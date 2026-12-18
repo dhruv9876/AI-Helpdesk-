@@ -336,3 +336,4 @@ One idea: the **triage tag**. Every ticket carries a coloured edge *and* its pri
 - Chart bars have no touch tooltips (the numbers are printed on the bars and available to screen readers as a list). Dark mode follows the OS; there is no toggle. Atkinson draws a slashed zero by design.
 - No article versioning or approval flow in the knowledge base; uploads are `.md` and `.txt` only.
 - The chat hub is in-memory, so the whole app needs a single server process (see Phase 4).
+- qwertyuiuhgfdxzxcvbn 
